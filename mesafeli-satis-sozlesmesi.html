@@ -1,29 +1,287 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mesafeli Satış Sözleşmesi | Selase Hilal Çay</title>
-<meta name="robots" content="noindex">
+<html class="dark scroll-smooth" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mesafeli Satış Sözleşmesi | Selase Hilal Gıda</title>
+<meta name="description" content="Selase Hilal Gıda mesafeli satış sözleşmesi ve ön bilgilendirme: sipariş, teslimat, cayma hakkı, ücret iadesi ve başvuru yolları."/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    try {
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "surface-container": "#0d241c",
+              "surface-dim": "#021710",
+              "on-surface": "#cfe8dc",
+              "background": "#021710",
+              "on-surface-variant": "#c1c8c3",
+              "on-background": "#cfe8dc",
+              "primary": "#abcebd",
+              "primary-container": "#1b3b2f",
+              "surface-container-lowest": "#00120b",
+              "gold": "#C9A961",
+              "cream": "#F9F6F0",
+              "forest": "#0B1F17"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            "spacing": {
+              "margin-mobile": "16px",
+              "section-padding": "120px",
+              "gutter": "24px",
+              "container-max": "1280px",
+              "margin-desktop": "64px"
+            },
+            "fontFamily": {
+              "headline-lg": ["Playfair Display"],
+              "headline-xl": ["Playfair Display"],
+              "body-md": ["Inter"],
+              "label-md": ["Inter"],
+              "body-lg": ["Inter"]
+            },
+            "fontSize": {
+              "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+              "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+              "headline-xl": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+              "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+              "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+            }
+          },
+        },
+      }
+    } catch (_e) {}
+  </script>
 <style>
-  body{background:#0B1F17;color:#E8E2D6;font-family:Inter,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:48px 24px;line-height:1.7}
-  h1{color:#C9A961;font-family:Georgia,serif}
-  .draft-notice{background:#3a2a12;border:1px solid #C9A961;padding:16px;border-radius:8px;margin-bottom:32px;font-size:14px}
-  a{color:#C9A961}
-</style>
+    .leaf-pattern {
+      background-image: radial-gradient(circle at 2px 2px, rgba(201,169,97,0.05) 1px, transparent 0);
+      background-size: 40px 40px;
+    }
+    .glass-panel {
+      background: rgba(13, 36, 28, 0.4);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(201, 169, 97, 0.1);
+    }
+    .policy-section h2 {
+      font-family: 'Playfair Display', serif;
+    }
+    .policy-section a:not(.btn) {
+      color: #C9A961;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .policy-section a:not(.btn):hover {
+      color: #ebd08f;
+    }
+  </style>
 </head>
-<body>
-<div class="draft-notice">
-  ⚠️ <strong>Taslak metin.</strong> Bu sayfa şablon olarak eklendi, gerçek
-  içerik değildir. WhatsApp veya üçüncü taraf bir pazaryeri üzerinden satış
-  yapıyorsanız, Mesafeli Sözleşmeler Yönetmeliği'ne uygun cayma hakkı,
-  teslimat ve iade koşullarını içeren gerçek metni tercihen bir avukatla
-  birlikte hazırlayın.
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-gold selection:text-surface-container-lowest">
+
+<!-- Header -->
+<header class="bg-background/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-primary/20 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto left-0 right-0">
+<a class="flex items-center gap-4" href="index.html">
+<span class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-gold tracking-tight">Selase Hilal Gıda</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-background/80 hover:text-gold transition-colors font-label-md text-label-md" href="index.html">Ana Sayfa</a>
+<a class="text-on-background/80 hover:text-gold transition-colors font-label-md text-label-md" href="index.html#urun">Koleksiyonumuz</a>
+<a class="text-on-background/80 hover:text-gold transition-colors font-label-md text-label-md" href="index.html#satis">Satış Noktaları</a>
+<a class="text-gold font-bold border-b-2 border-gold pb-1 font-label-md text-label-md" href="https://www.turkiyemin.com/urun/selase-hilal-cay-bahcem-premium-p-TUR0000001PQ1" rel="noopener noreferrer" target="_blank">Sipariş Ver</a>
+</nav>
+<a class="hidden md:flex items-center gap-2 bg-transparent border border-gold text-gold px-6 py-2 rounded hover:bg-gold hover:text-forest transition-all duration-300 font-label-md text-label-md" href="https://wa.me/905318581834" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+    İletişim
+  </a>
+<a class="md:hidden flex items-center gap-1 border border-gold/60 text-gold px-3 py-2 rounded font-label-md text-label-md" href="index.html">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+    Ana Sayfa
+  </a>
+</header>
+
+<main class="bg-forest leaf-pattern pt-32 pb-24 min-h-screen">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
+
+<!-- Page title -->
+<div class="text-center space-y-4 mb-12">
+<span class="material-symbols-outlined text-gold text-5xl">contract</span>
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-gold">Mesafeli Satış Sözleşmesi</h1>
+<div class="w-24 h-[1px] bg-gold/50 mx-auto"></div>
+<p class="font-body-md text-on-surface-variant max-w-xl mx-auto">Bu metin, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği uyarınca hazırlanmış ön bilgilendirme ve sözleşme koşullarını içerir.</p>
+<p class="font-body-md text-sm text-on-surface-variant/60">Son güncelleme: 22 Aralık 2026</p>
 </div>
-<h1>Mesafeli Satış Sözleşmesi</h1>
-<p>[Buraya satıcı bilgileri, ürün/hizmet açıklaması, ödeme ve teslimat
-şartları, cayma hakkı süresi (14 gün) ve iade koşullarına ilişkin kendi
-metninizi ekleyin.]</p>
-<p><a href="index.html">← Ana sayfaya dön</a></p>
-</body>
-</html>
+
+<!-- Summary -->
+<div class="glass-panel rounded-xl border border-gold/30 bg-gold/5 p-6 md:p-8 mb-12">
+<h2 class="font-headline-lg text-[22px] text-gold mb-5">Kısaca</h2>
+<ul class="space-y-3 text-on-background/90">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-gold text-[20px] mt-0.5">check_circle</span><span>WhatsApp, telefon veya e-posta ile doğrudan bize verilen siparişler için geçerlidir.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-gold text-[20px] mt-0.5">check_circle</span><span>Toplam fiyat ve teslimat masrafı, siparişi onaylamadan önce size yazılı olarak bildirilir.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-gold text-[20px] mt-0.5">check_circle</span><span>Teslimattan itibaren 14 gün içinde cayma hakkınız vardır; iade kargo ücreti bize aittir.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-gold text-[20px] mt-0.5">check_circle</span><span>Ambalajı açılmış çaylarda cayma hakkı kullanılamaz; ayıplı ürün haklarınız saklıdır.</span></li>
+</ul>
+</div>
+
+<!-- Policy content -->
+<article class="policy-section space-y-12 text-on-surface-variant leading-relaxed">
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">1. Taraflar</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p><strong class="text-on-background">Satıcı:</strong> Selase Hilal Gıda Turizm İnşaat Sanayi ve Tic. Ltd. Şti., Küplüce Mahallesi Narçiçeği Sokak No:40, Üsküdar / İstanbul. Telefon: +90 531 858 18 34. E-posta: <a href="mailto:iletisim@selasehilal.com">iletisim@selasehilal.com</a>. Satıcının MERSİS veya vergi kimlik numarası, sipariş onayından önce gönderilen sipariş özetinde bildirilir.</p>
+<p><strong class="text-on-background">Alıcı:</strong> Ürünü ticari veya mesleki olmayan amaçlarla satın alan, adı ve iletişim bilgileri sipariş özetinde yer alan tüketici.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">2. Konu ve Kapsam</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Bu sözleşme, Alıcı’nın WhatsApp, telefon veya e-posta yoluyla Satıcı’dan doğrudan sipariş ettiği ürünlerin satışı ve teslimine ilişkin hak ve yükümlülükleri düzenler.</p>
+<p><strong class="text-on-background">Türkiyemin</strong> gibi platformlar üzerinden verilen siparişlerde, sipariş sırasında o platformda onayladığınız ön bilgilendirme formu ve sözleşme geçerlidir. Fiziki satış noktalarından yapılan alışverişler bu sözleşmenin kapsamında değildir.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">3. Ürün, Fiyat ve Sipariş Özeti</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Siparişiniz kesinleşmeden önce size WhatsApp veya e-posta ile şu bilgileri içeren bir sipariş özeti gönderilir:</p>
+<ul class="list-disc pl-6 space-y-2 marker:text-gold">
+<li>ürünün adı, temel nitelikleri, net miktarı ve adedi,</li>
+<li>vergiler dahil toplam satış fiyatı,</li>
+<li>varsa teslimat masrafı ve ödenecek toplam tutar,</li>
+<li>ödeme yöntemi, teslimat adresi ve teslim süresi,</li>
+<li>iade için kullanılacak kargo firması.</li>
+</ul>
+<p>Sipariş özeti bu sözleşmenin ayrılmaz parçasıdır. Önceden bildirilmeyen ek masraflar Alıcı’dan istenemez.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">4. Sözleşmenin Kurulması</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Sözleşme, Alıcı’nın bu metni ve sipariş özetini inceleyip siparişi <strong class="text-on-background">ödeme yükümlülüğü altına girdiğini bilerek</strong> yazılı olarak onaylamasıyla kurulur. Telefonla verilen siparişlerde de sipariş özeti ve bu metin yazılı olarak iletilir ve onay alınır.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">5. Ödeme</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Ödeme, sipariş özetinde belirtilen yöntemle yapılır. Bu web sitesi üzerinden ödeme veya kart bilgisi alınmaz. Satışa ilişkin fatura Alıcı’ya iletilir.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">6. Teslimat</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Ürün, sipariş özetinde belirtilen süre içinde ve her halde siparişin Satıcı’ya ulaşmasından itibaren <strong class="text-on-background">en geç 30 gün içinde</strong> Alıcı’nın bildirdiği adrese teslim edilir.</p>
+<p>Bu süre içinde teslimat yapılmazsa Alıcı sözleşmeyi feshedebilir. Bu durumda, varsa teslimat masrafları dahil tahsil edilen tüm ödemeler, fesih bildiriminin Satıcı’ya ulaşmasından itibaren 14 gün içinde kanuni faiziyle birlikte iade edilir.</p>
+<p>Teslimatın imkânsız hale gelmesi durumunda Satıcı, bunu öğrendiği tarihten itibaren 3 gün içinde Alıcı’ya yazılı olarak bildirir ve tüm ödemeleri bildirim tarihinden itibaren en geç 14 gün içinde iade eder.</p>
+<p>Ürünün Alıcı’ya veya Alıcı’nın belirlediği kişiye tesliminden önce oluşan kayıp ve hasardan Satıcı sorumludur. Alıcı, Satıcı’nın belirlediği taşıyıcı dışında bir taşıyıcı talep ederse, ürünün bu taşıyıcıya tesliminden sonra oluşan kayıp ve hasardan Satıcı sorumlu değildir.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">7. Cayma Hakkı</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Alıcı, ürünü teslim aldığı tarihten itibaren <strong class="text-on-background">14 gün içinde</strong> gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir. Cayma hakkı, ürün teslim edilmeden önce de kullanılabilir. Birden fazla parça halinde teslim edilen siparişlerde süre, son parçanın teslim alındığı gün başlar.</p>
+<p>Cayma bildirimi bu süre dolmadan <a href="mailto:iletisim@selasehilal.com">iletisim@selasehilal.com</a> adresine veya <a href="https://wa.me/905318581834" target="_blank" rel="noopener noreferrer">WhatsApp</a> üzerinden yazılı olarak iletilir. Aşağıdaki örnek kullanılabilir; caymayı açıkça belirten başka bir yazılı bildirim de yeterlidir.</p>
+<div class="glass-panel rounded p-6 space-y-3">
+<p class="text-on-background font-semibold">Örnek Cayma Bildirimi</p>
+<p>Kime: Selase Hilal Gıda Turizm İnşaat Sanayi ve Tic. Ltd. Şti., Küplüce Mahallesi Narçiçeği Sokak No:40, Üsküdar / İstanbul, iletisim@selasehilal.com</p>
+<p>Aşağıdaki ürünün satışına ilişkin sözleşmeden cayma hakkımı kullandığımı bildiririm.</p>
+<p>Ürün ve miktar:<br/>Sipariş veya teslim tarihi:<br/>Sipariş numarası (varsa):<br/>Ad, soyad:<br/>Adres:<br/>Tarih ve imza (yalnızca kâğıt üzerinde gönderilirse):</p>
+</div>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">8. İade ve Geri Ödeme</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<ul class="list-disc pl-6 space-y-2 marker:text-gold">
+<li>Alıcı, cayma bildiriminden itibaren <strong class="text-on-background">14 gün içinde</strong> ürünü Satıcı’nın adresine geri gönderir.</li>
+<li><strong class="text-on-background">İade kargo ücreti Satıcı’ya aittir.</strong> Satıcı iade için kullanılacak kargo firmasını ve gönderi bilgisini iletir. Bu firmanın Alıcı’nın bulunduğu yerde şubesi yoksa ürün, ek ücret istenmeden Alıcı’dan aldırılır.</li>
+<li>Satıcı, varsa teslimat masrafları dahil tahsil ettiği tüm ödemeleri, cayma bildiriminin kendisine ulaşmasından itibaren <strong class="text-on-background">en geç 14 gün içinde</strong>, ödemenin yapıldığı yöntemle, masrafsız ve tek seferde iade eder.</li>
+</ul>
+<p>Ayrıntılı bilgi <a href="iade-politikasi.html">İade ve Cayma Politikası</a> sayfasındadır.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">9. Cayma Hakkının Kullanılamayacağı Haller</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Yönetmeliğin 15. maddesi uyarınca, tesliminden sonra ambalajı, bandı, mührü veya paketi açılmış olup iadesi sağlık ve hijyen açısından uygun olmayan ürünlerde cayma hakkı kullanılamaz. Bu nedenle <strong class="text-on-background">ambalajı açılmış çay paketlerinde cayma hakkı bulunmaz.</strong></p>
+<p>Bu istisna, ayıplı veya yanlış gönderilen ürünlere ilişkin hakları etkilemez.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">10. Ayıplı Ürün</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Ürünün ayıplı olması halinde Alıcı, 6502 sayılı Kanun’un 11. maddesi uyarınca sözleşmeden dönme, ayıp oranında bedel indirimi, aşırı masraf gerektirmediği takdirde ücretsiz onarım veya imkân varsa ayıpsız misliyle değişim haklarından birini kullanabilir. Kargo sırasında hasar gören paketler için teslimatta tutanak tutturulması önerilir; tutanak tutulmamış olması yasal hakları ortadan kaldırmaz.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">11. Kişisel Veriler</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Alıcı’nın kişisel verileri <a href="gizlilik-politikasi.html">Gizlilik Politikası</a> sayfasında açıklanan şekilde işlenir.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">12. Şikâyet ve Uyuşmazlıkların Çözümü</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Şikâyetler, Satıcı’nın aşağıdaki iletişim bilgilerine iletilebilir. Alıcı, uyuşmazlık halinde Ticaret Bakanlığınca her yıl ilan edilen parasal sınırlar dahilinde, kendi yerleşim yerindeki veya tüketici işleminin yapıldığı yerdeki <strong class="text-on-background">tüketici hakem heyetine</strong>, bu sınırların üzerinde ise <strong class="text-on-background">tüketici mahkemesine</strong> başvurabilir. Tüketici mahkemesinde dava açmadan önce, kanunda öngörülen hallerde arabulucuya başvurulması zorunludur.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">13. Yürürlük</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<p>Alıcı’nın siparişi onayladığı tarihte yayımda olan metin o sipariş için geçerlidir. Sözleşme ve sipariş özeti Alıcı’ya WhatsApp veya e-posta ile iletilir; satışa ilişkin bilgi ve belgeler Satıcı tarafından 3 yıl süreyle saklanır.</p>
+</section>
+
+<section class="space-y-4">
+<h2 class="text-2xl md:text-3xl text-gold">14. İletişim</h2>
+<div class="w-12 h-[1px] bg-gold/40"></div>
+<div class="glass-panel rounded-xl p-6 md:p-8 space-y-4">
+<p class="text-on-background font-semibold">Selase Hilal Gıda Turizm İnşaat Sanayi ve Tic. Ltd. Şti.</p>
+<p class="flex items-start gap-3"><span class="material-symbols-outlined text-gold text-[20px]">location_on</span><span>Küplüce Mahallesi Narçiçeği Sokak No:40<br/>Üsküdar / İSTANBUL</span></p>
+<p class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-[20px]">mail</span><a href="mailto:iletisim@selasehilal.com">iletisim@selasehilal.com</a></p>
+<p class="flex items-center gap-3"><span class="material-symbols-outlined text-gold text-[20px]">call</span><a href="tel:+905318581834">+90 531 858 18 34</a></p>
+</div>
+</section>
+
+</article>
+
+<!-- Back button -->
+<div class="text-center pt-16">
+<a class="btn inline-flex items-center justify-center gap-2 bg-gold text-forest font-label-md text-label-md px-8 py-4 rounded hover:bg-[#ebd08f] transition-all duration-300 font-semibold" href="index.html">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          Ana Sayfaya Dön
+        </a>
+</div>
+
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-dim w-full py-16 border-t border-primary/10">
+<div class="flex flex-col items-center text-center px-margin-mobile md:px-margin-desktop space-y-8 max-w-container-max mx-auto">
+<div class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-gold">Selase Hilal Gıda</div>
+<div class="space-y-3">
+<p class="font-body-md text-on-surface-variant font-semibold">Selase Hilal Gıda Turizm İnşaat Sanayi ve Tic. Ltd. Şti.</p>
+<p class="font-body-md text-on-surface-variant/60">Üsküdar / İstanbul</p>
+<div class="flex flex-wrap justify-center gap-6 mt-2">
+<a class="font-body-md text-on-surface-variant/60 hover:text-gold transition-colors inline-flex items-center gap-1.5" href="tel:+905318581834"><span class="material-symbols-outlined text-[16px]">call</span>+90 531 858 18 34</a>
+<a class="font-body-md text-on-surface-variant/60 hover:text-gold transition-colors inline-flex items-center gap-1.5" href="mailto:iletisim@selasehilal.com"><span class="material-symbols-outlined text-[16px]">mail</span>iletisim@selasehilal.com</a>
+</div>
+</div>
+<nav class="flex flex-wrap justify-center gap-6 pt-6 border-t border-gold/10 w-full max-w-2xl">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-gold transition-colors opacity-80 hover:opacity-100" href="index.html">Ana Sayfa</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-gold transition-colors opacity-80 hover:opacity-100" href="kullanim-kosullari.html">Kullanım Koşulları</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-gold transition-colors opacity-80 hover:opacity-100" href="gizlilik-politikasi.html">Gizlilik Politikası</a>
+<a class="font-label-md text-label-md text-gold" href="mesafeli-satis-sozlesmesi.html">Mesafeli Satış Sözleşmesi</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-gold transition-colors opacity-80 hover:opacity-100" href="iade-politikasi.html">İade ve Cayma Politikası</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-gold transition-colors opacity-80 hover:opacity-100" href="https://wa.me/905318581834" rel="noopener noreferrer" target="_blank">İletişim</a>
+</nav>
+<p class="font-body-md text-on-surface-variant/40 text-sm pt-4">© 2026 Selase Hilal Gıda. Tüm Hakları Saklıdır.</p>
+</div>
+</footer>
+
+</body></html>
